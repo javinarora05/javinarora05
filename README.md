@@ -1,115 +1,160 @@
-![Hello World](assets/hello_world.svg)
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Javin Arora — Full-Stack Developer | Backend Engineer | AI & ML | DSA" />
+</p>
+
+## 🎯 About Me
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+```javascript
+const javin = {
+  role: "CS Undergraduate · Full-Stack & Backend Engineer",
+  location: "India 🇮🇳",
+
+  building: [
+    "AI Agents & LLM Orchestration (LangGraph)",
+    "Full-Stack MERN & Spring Boot Systems"
+  ],
+
+  learning: [
+    "System Design & Scalable Architectures",
+    "Data Science & Machine Learning",
+    "Java DSA"
+  ],
+
+  tech: {
+    frontend: ["React", "Vite", "Tailwind CSS", "Ant Design"],
+    backend: ["Java", "Spring Boot", "Node.js", "Express", "FastAPI"],
+    ai: ["LangGraph", "Python", "Scikit-Learn", "Pandas"],
+    database: ["MongoDB", "PostgreSQL", "MySQL", "Firebase"]
+  }
+};
+```
+
+> *"The more varieties of different kinds of notations are still useful — don't only read the people who code like you."*
+> <br>— **Donald Knuth**
+
+</td>
+<td width="42%" align="center" valign="middle">
+  <img src="assets/coding_room.svg" width="320" alt="Developer coding at desk" />
+</td>
+</tr>
+</table>
+
+---
+
+## 📫 Connect With Me
 
 <p align="center">
-
-# Javin Arora here 🔥 !
-
+  <a href="https://github.com/javinarora05">
+    <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/javin-arora-66009a376/">
+    <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=javinarora05&label=Profile%20Views&color=6d5dfc&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-<p align="center">
-
-## Namaste 🙏 I'm Javin Arora
-
-</p>
-
-![About Me](assets/about_me_title.svg)
+## 🛠️ Tech Stack
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=javinarora05&label=Profile%20Views&color=6d5dfc&style=for-the-badge" alt="Profile views" />
+  <img src="https://skillicons.dev/icons?i=java,py,js,html,css,react,vite,tailwind,bootstrap,nodejs,express,spring,fastapi,mongodb,mysql,postgres,firebase,git,github,docker,vscode,postman,linux,npm&perline=12" alt="Tech Stack Icons" />
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" alt="Zustand" />
+  <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
+  <img src="https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=3395FF" alt="Razorpay" />
+</p>
+
+---
+
+## 🚀 Pinned & MVP Projects
 
 <table>
 <tr>
-<td width="55%">
+<td width="50%" valign="top">
 
-🌟 Began my journey with **software development** and I'm currently building my skills across full-stack engineering, backend systems and data.
-
-<br>
-
-🌙 I work on **full-stack development and backend engineering**, while continuously exploring data analytics and machine learning.
-
-<br>
-
-🌱 I am currently pursuing a degree in **Computer Science** and sharpening my problem-solving skills through DSA and real-world projects.
-
-<br>
-
-⚡ I work with **Java, Spring Boot, Node.js, Express, React, databases and REST APIs**, and I'm always trying to understand what happens under the hood.
-
-<br>
-
-💬 Ask me about **MERN, Spring Boot, REST APIs, MongoDB, SQL, Java DSA and full-stack development.**
-
-<br>
-
-🔥 Interested in **Data Science, Machine Learning, Backend Architecture, System Design and scalable software.**
-
-<br>
-
-✨ I like building things, breaking things, fixing them, and making them better.
+### 🤖 [AutoPilot AI](https://github.com/javinarora05/autopilot-ai)
+Multilingual (English & Hinglish) automotive dealership sales agent with LangGraph orchestration, guardrails, human-in-the-loop handover, DealerGPT & evaluation harness.
+<br><br>
+`Python` · `LangGraph` · `FastAPI` · `React` · `Docker`
 
 </td>
+<td width="50%" valign="top">
 
-<td width="45%" align="center">
+### 📊 [IDURAR ERP-CRM Lite](https://github.com/javinarora05/crm)
+Full-stack ERP-CRM featuring JWT auth, client directory, product catalog, dynamic invoicing with tax calculations, and an executive KPI dashboard.
+<br><br>
+`MongoDB` · `Express` · `React 18` · `Node.js` · `Ant Design`
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="330" alt="Developer coding animation" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 [ShopKart](https://github.com/javinarora05/shop_kart)
+Full-stack MERN e-commerce platform with HTTP-only JWT cookies, product search/filtering, wishlist & cart stock checks, Razorpay checkout, and Jest/Supertest suite.
+<br><br>
+`React` · `Tailwind CSS` · `Node.js` · `MongoDB` · `Razorpay`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 [SST Pulse (Campus Hub)](https://github.com/javinarora05/SST-Vault-endsem-project-)
+Campus event & deadline hub with unified calendar, Firestore RSVP tracking, Google Auth, lazy-loaded routes, dark mode, and Framer Motion UI.
+<br><br>
+`React` · `Vite` · `Firebase` · `Zustand` · `Framer Motion`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏛️ [Student Management API](https://github.com/javinarora05/student-management-api)
+RESTful backend with CRUD, search, pagination & sorting, DTO validation, duplicate-email prevention, global exception handling, and Swagger/OpenAPI docs.
+<br><br>
+`Java` · `Spring Boot` · `MySQL` · `Maven` · `OpenAPI`
+
+</td>
+<td width="50%" valign="top">
+
+### 💰 [Money Wise](https://github.com/javinarora05/Money-Wise)
+Personal finance & expense-tracking web app for categorizing transactions, viewing weekly/monthly summaries, and analyzing spending habits.
+<br><br>
+`React` · `Vite` · `JavaScript`
 
 </td>
 </tr>
 </table>
 
-![Socials](assets/socials_title.svg)
+---
+
+## 📊 GitHub Analytics
 
 <p align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/javinarora05)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/javin-arora-66009a376/)
-
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=javinarora05&theme=tokyo_night" width="100%" alt="Profile Details" />
 </p>
 
-![Tech Stack](assets/tech_stack_title.svg)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=javinarora05&theme=tokyo_night" width="49%" alt="Top Languages by Repo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=javinarora05&theme=tokyo_night&utcOffset=5.5" width="49%" alt="Commits UTC +5.30" />
+</p>
 
-### Languages
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=javinarora05&theme=tokyo_night" width="49%" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=javinarora05&theme=tokyo_night" width="49%" alt="Top Languages by Commit" />
+</p>
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%237952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-### Backend
-
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23000000.svg?style=for-the-badge&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/spring_boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black)
-
-### Data / Machine Learning
-
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=javinarora05&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
