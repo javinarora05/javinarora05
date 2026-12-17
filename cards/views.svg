@@ -31,11 +31,11 @@
 .rg{opacity:0;transform-box:fill-box;transform-origin:center;animation:ring 1s ease-out both}
 @media (prefers-reduced-motion: reduce){.r,.f,.g,.gx,.p,.live,.sp,.n,.nu,.ti,.sl,.ai,.ro,.rg{animation:none!important;opacity:1!important;transform:none!important}.sh,.rg{display:none}}
 </style>
-<rect width="639.200" height="92.5" rx="12" fill="#f3f3f1"/>
+<rect width="639.200" height="92.5" rx="12" fill="#161b22"/>
 <g class="f" style="animation-delay:0.10s">
-  <rect class="live" x="40" y="25" width="8" height="8" rx="2" fill="#2f55ff"/>
-  <text x="58" y="33" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#6e6e73">PROFILE REACH</text>
+  <rect class="live" x="40" y="25" width="8" height="8" rx="2" fill="#5882ff"/>
+  <text x="58" y="33" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#8b949e">PROFILE REACH</text>
 </g>
-<text class="r" style="animation-delay:0.18s" x="38" y="69" font-family="'Instrument Serif', Georgia, serif" font-size="32" fill="#111111">Thanks for <tspan font-style="italic" fill="#2f55ff">stopping by</tspan></text>
-<text class="f" style="animation-delay:0.28s" x="613.2" y="51" text-anchor="end" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#6e6e73">REAL-TIME VIEWS &#8594;</text>
+<text class="r" style="animation-delay:0.18s" x="38" y="69" font-family="'Instrument Serif', Georgia, serif" font-size="32" fill="#f0f6fc">Thanks for <tspan font-style="italic" fill="#5882ff">stopping by</tspan></text>
+<text class="f" style="animation-delay:0.28s" x="613.2" y="51" text-anchor="end" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#8b949e">REAL-TIME VIEWS &#8594;</text>
 </svg>

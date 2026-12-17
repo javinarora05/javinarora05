@@ -34,13 +34,14 @@ PORTRAIT = os.path.join(ROOT, "javin-ascii.svg")
 GH_USER = os.environ.get("GH_PROFILE_USER", os.environ.get("GH_LOGIN", "javinarora05"))
 
 # ---- brand tokens -----------------------------------------------------------
-PAPER = "#f3f3f1"
-PAPER_DEEP = "#e2e2de"
-INK = "#111111"
-INK_SOFT = "#3a3a3c"
-MUTED = "#6e6e73"
-RULE = "#dcdcd7"
-TECH = "#2f55ff"
+PAPER = "#161b22"
+PAPER_DEEP = "#21262d"
+INK = "#f0f6fc"
+INK_SOFT = "#c9d1d9"
+MUTED = "#8b949e"
+RULE = "#30363d"
+TECH = "#5882ff"
+TECH_TILE = "#2f55ff"
 STUDIO = "#ef3b2d"
 LEARN = "#ffc81a"
 W = 880  # full card width, GitHub's README column at 100%
@@ -239,7 +240,7 @@ def about():
         (TECH, "Full-Stack:", "React 18/19, Vite, Tailwind, Node.js, Express & MongoDB."),
         (STUDIO, "Backend & APIs:", "Java Spring Boot, Python FastAPI, PostgreSQL & Redis."),
         (INK, "Applied AI:", "LangGraph, Groq LLM pipelines & Chrome MV3 extensions."),
-        ("#d99b00", "DevOps & Testing:", "Docker, Prometheus, Grafana, Jest, JUnit 5 & Pytest."),
+        ("#ffc81a", "DevOps & Testing:", "Docker, Prometheus, Grafana, Jest, JUnit 5 & Pytest."),
     ]
     y_p1 = 116
     y_p2 = y_p1 + len(p1) * 19 + 12
@@ -349,7 +350,7 @@ def techstack():
         ("FULL-STACK & BACKEND", 4, [
             ("React", "#0891B2"),
             ("Node.js", "#16A34A"),
-            ("Express", "#111111"),
+            ("Express", "#e6edf3"),
             ("Spring Boot", "#6DB33F"),
             ("FastAPI", "#009688"),
             ("Vite", "#646CFF"),
@@ -362,13 +363,13 @@ def techstack():
             ("MySQL", "#00758F"),
             ("Firebase", "#D97706"),
             ("Docker", "#2496ED"),
-            ("Vercel", "#111111"),
+            ("Vercel", "#e6edf3"),
             ("Grafana", "#F46800"),
             ("Supabase", "#16A34A"),
         ]),
         ("DEVOPS & TOOLS", 5, [
             ("Git", "#EF3B2D"),
-            ("GitHub", "#181717"),
+            ("GitHub", "#e6edf3"),
             ("Linux", "#B45309"),
             ("Pytest", "#0A9EDC"),
             ("Jest", "#C21325"),
@@ -401,7 +402,7 @@ def techstack():
             cat_svgs.append(
                 f'<g class="r" {d(delay)}>'
                 f'<rect x="{px:.1f}" y="{py}" width="{pw:.1f}" height="{ph}" rx="7.5" '
-                f'fill="#ffffff" fill-opacity="0.92" stroke="{col}" stroke-opacity="0.28" stroke-width="1"/>'
+                f'fill="#0d1117" fill-opacity="0.88" stroke="{col}" stroke-opacity="0.38" stroke-width="1"/>'
                 f'<g transform="translate({px + 8:.1f} {py + 7.5})">{tech_glyph(name, col)}</g>'
                 f'<text x="{px + 29:.1f}" y="{py + 19.5}" font-family="{SANS}" font-weight="600" '
                 f'font-size="{font_sz}" fill="{INK}">{escape(name)}</text>'
@@ -419,9 +420,9 @@ def techstack():
     <stop offset="1" stop-color="{TECH}" stop-opacity="0"/>
   </linearGradient>
   <radialGradient id="orb" cx="50%" cy="50%" r="50%">
-    <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
-    <stop offset=".35" stop-color="{TECH}" stop-opacity=".35"/>
-    <stop offset=".7" stop-color="{LEARN}" stop-opacity=".18"/>
+    <stop offset="0" stop-color="{TECH}" stop-opacity=".42"/>
+    <stop offset=".45" stop-color="{TECH}" stop-opacity=".2"/>
+    <stop offset=".75" stop-color="{LEARN}" stop-opacity=".1"/>
     <stop offset="1" stop-color="{TECH}" stop-opacity="0"/>
   </radialGradient>
 </defs>
@@ -535,7 +536,7 @@ def activity(data):
         is_best = m is best
         bh = max(4, round(m["total"] / top * maxh))
         x = x0 + i * (bw + gap)
-        fill = TECH if is_best else ("#c9c9c4" if partial else INK)
+        fill = TECH if is_best else ("#484f58" if partial else INK)
         label = datetime.date.fromisoformat(m["month"] + "-01").strftime("%b")
         bars.append(
             f'<rect class="g" style="animation-delay:{2.2 + i * 0.07:.2f}s" x="{x:.1f}" y="{base - bh}" '
@@ -830,7 +831,7 @@ def section_title(slug, text, italic, theme, delay=0.35):
 
 
 # ---- 5 · blue contribution graph -----------------------------------------------
-BLUE = [PAPER_DEEP, "#c8d3ff", "#94a8ff", "#6280ff", TECH, "#1a3be0"]
+BLUE = [PAPER_DEEP, "#1b2e59", "#24428a", "#2f59bf", TECH, "#82a4ff"]
 
 
 def level_for(c):
@@ -896,7 +897,7 @@ def contact():
     h = 330
     art_uri = img_uri("contact-art.jpg", "image/jpeg")
     boxes = [
-        ("GitHub", "@javinarora05", "#111111", "GH"),
+        ("GitHub", "@javinarora05", "#e6edf3", "GH"),
         ("LinkedIn", "javin-arora", "#0A66C2", "in"),
         ("Email", "javinarora05@gmail.com", "#EA4335", "M"),
         ("Projects", "github.com/javinarora05", TECH, "↗"),
@@ -909,7 +910,7 @@ def contact():
         sub_size = "8.7" if len(sub) > 20 else "9.5"
         tile_svgs.append(
             f'<g class="r" {d(0.3 + i * 0.08)}>'
-            f'<rect x="{tx}" y="{ty}" width="210" height="70" rx="10" fill="#ffffff" stroke="{RULE}" stroke-width="1"/>'
+            f'<rect x="{tx}" y="{ty}" width="210" height="70" rx="10" fill="#0d1117" stroke="{RULE}" stroke-width="1"/>'
             f'<rect x="{tx + 12}" y="{ty + 17}" width="36" height="36" rx="8" fill="{accent}" fill-opacity="0.12" stroke="{accent}" stroke-opacity="0.28"/>'
             f'<text x="{tx + 30}" y="{ty + 40}" text-anchor="middle" font-family="{MONO}" font-size="14" font-weight="600" fill="{accent}">{escape(badge_txt)}</text>'
             f'<text x="{tx + 57}" y="{ty + 33}" font-family="{SANS}" font-weight="600" font-size="14" fill="{INK}">{escape(label)}</text>'
@@ -950,7 +951,7 @@ def contact_buttons():
     """Four 25%-width clickable action button cards that tile cleanly under contact.svg."""
     btn_w, btn_h = (W - 3 * GAP) / 4, 58  # 211px drawn + 9px baked spacing = 220px (25%)
     buttons = [
-        ("github", "GitHub", "View repos", "#111111", "GH"),
+        ("github", "GitHub", "View repos", "#e6edf3", "GH"),
         ("linkedin", "LinkedIn", "Chat & connect", "#0A66C2", "in"),
         ("email", "Email", "Mail me", "#EA4335", "M"),
         ("portfolio", "Projects", "All repositories", TECH, "↗"),
@@ -1057,7 +1058,7 @@ if __name__ == "__main__":
     tile(
         "build",
         "BUILD",
-        TECH,
+        TECH_TILE,
         "#ffffff",
         f"{own_count}+",
         "projects",
@@ -1080,7 +1081,7 @@ if __name__ == "__main__":
         "learn",
         "LEARN",
         LEARN,
-        INK,
+        "#111111",
         "2",
         "degrees",
         "Scaler SST CS & AI · IIT Madras BS Data Science (2025–29).",

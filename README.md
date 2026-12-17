@@ -16,7 +16,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-contact-dark.svg" /><img src="./cards/title-contact-light.svg" width="100%" alt="Get in touch" /></picture><br>
 <img src="./cards/contact.svg" width="100%" alt="Get in Touch with Javin Arora: GitHub, LinkedIn, Email, Projects." /><br>
 <a href="https://github.com/javinarora05" target="_blank"><img src="./cards/btn-github.svg" width="25%" alt="GitHub: View repos" /></a><a href="https://www.linkedin.com/in/javin-arora-66009a376/" target="_blank"><img src="./cards/btn-linkedin.svg" width="25%" alt="LinkedIn: Chat and connect" /></a><a href="mailto:javinarora05@gmail.com" target="_blank"><img src="./cards/btn-email.svg" width="25%" alt="Email: Mail me" /></a><a href="https://github.com/javinarora05?tab=repositories" target="_blank"><img src="./cards/btn-portfolio.svg" width="25%" alt="Projects: All repositories" /></a><br>
-<img src="./cards/views.svg" width="74%" alt="Profile Reach: Thanks for stopping by" /><img src="https://github-view-counter.vercel.app/api?username=javinarora05&base=0&label=LIVE+VIEWS&bgColor=%23f3f3f1&color=%232f55ff&labelColor=%236e6e73&iconColor=%232f55ff&size=12&layout=vertical&style=rounded" width="26%" alt="Live profile views counter" />
+<img src="./cards/views.svg" width="74%" alt="Profile Reach: Thanks for stopping by" /><img src="https://github-view-counter.vercel.app/api?username=javinarora05&base=0&label=LIVE+VIEWS&bgColor=%23161b22&color=%235882ff&labelColor=%238b949e&iconColor=%235882ff&size=12&layout=vertical&style=rounded" width="26%" alt="Live profile views counter" />
 </div>
 
 <div align="center">
