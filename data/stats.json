@@ -4,7 +4,6 @@
   "best_week": 59,
   "weekly": [
     0,
-    0,
     14,
     7,
     0,
@@ -55,16 +54,10 @@
     0,
     0,
     59,
-    12
+    12,
+    0
   ],
   "weeks": [
-    [
-      {
-        "contributionCount": 0,
-        "date": "2025-12-20",
-        "weekday": 6
-      }
-    ],
     [
       {
         "contributionCount": 0,
@@ -1987,6 +1980,13 @@
         "contributionCount": 0,
         "date": "2026-12-19",
         "weekday": 6
+      }
+    ],
+    [
+      {
+        "contributionCount": 0,
+        "date": "2026-12-20",
+        "weekday": 0
       }
     ]
   ],
